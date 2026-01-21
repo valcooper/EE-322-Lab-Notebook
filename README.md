@@ -4,8 +4,54 @@
 This Repository is used as an **EE-322** *Engineering Design VI* Lab Notebook
 >this notebook will be updated throughout the semester
 
+### Week 1 Notes
 
-
+#### Heading
+```md
+- # H1
+- ## H2
+- ### H3
+```
+#### Bold	
+```md
+**bold text**
+```
+#### Italic	
+```md
+*italicized text*
+```
+#### Blockquote	
+```md
+> blockquote
+```
+#### Ordered List	
+```md
+1. First item
+2. Second item
+3. Third item
+```
+#### Unordered List
+```md
+- First item
+- Second item
+- Third item
+```
+#### Code	
+```md
+`code`
+```
+#### Horizontal Rule	
+```md
+---
+```
+Link	
+```md
+[title](https://www.example.com)
+```
+Image	
+```md
+![alt text](image.jpg)
+```
 
 
 
@@ -37,4 +83,4 @@ Use [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-
 ```python
 print("Hello EE-322!")
 ```
-![]()
+![](Elephant.jpg)
